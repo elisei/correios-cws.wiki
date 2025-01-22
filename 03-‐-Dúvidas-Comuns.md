@@ -88,3 +88,9 @@ Salve e aplique a regra
 
 ## Aplicação do rastreio
 O módulo só irá iniciar a gestão de entrega caso o pedido esteja no status "complete", conforme definido em https://github.com/elisei/sigep-web-carrier/blob/main/etc/di.xml#L35
+
+## Valor divergente
+
+Nosso módulo trabalha com o cálculo para a sua embalagem de envio mais o peso real dos produtos comprados. Por tanto verifique sua embalagem cadastrada no módulo.
+
+Caso ache interessante personalize com caixas de maiores/menores dimensões.
