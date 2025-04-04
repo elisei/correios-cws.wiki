@@ -1,0 +1,29 @@
+![Seção Loja -> Configuração](https://github.com/user-attachments/assets/757f653a-8121-45ec-a035-0ebca7cc58a2)
+
+![Seção Loja -> Configuração -> Métodos de Entrega](https://github.com/user-attachments/assets/f4ee6947-b930-475b-a4ec-a6f36a4c0f67)
+
+![Correios -> Credencias (1º acesso)](https://github.com/user-attachments/assets/fbc10f7d-a8ab-451b-9ddb-8c1cb630d71e)
+
+![Correios -> Credencias (Visão após salvar dados de credenciais)](https://github.com/user-attachments/assets/5fc9cd2d-85ee-443c-9de5-fb69c3d54e8f)
+
+![Correios -> Credencias (Visão após após testar a credencial, cenário de sucesso)(https://github.com/user-attachments/assets/c5b3b669-e50e-47d7-afb8-61138a2742d0)
+
+![Correios (Novas opções de configuração são habilitadas após validar sua credencial)](https://github.com/user-attachments/assets/9af416bc-39cd-4c89-a77a-291c3b3dbfd4)
+
+![Correios -> Configuração Básica](https://github.com/user-attachments/assets/99e7e8b2-166c-454b-bedd-09330d63f907)
+
+![Correios -> Configurações de Método - Antes de Atualizar serviços](https://github.com/user-attachments/assets/b9bb1361-4afa-48b5-bd14-d78e35c8c0e6)
+
+![Correios -> Configurações de Método - Tela de Sucesso após Atualizar serviços]](https://github.com/user-attachments/assets/7430ac49-05eb-4aa8-a4ec-9b09587caf5b)
+
+![Correios -> Configurações de Método - Dados de serviços carregados](https://github.com/user-attachments/assets/e07ef8e4-2980-41e8-bf05-f7e703f36d10)
+
+![Correios -> Configurações de Serviços](https://github.com/user-attachments/assets/c4f2aeef-961b-4905-bdf9-f026e8aaa8be)
+
+![[Correios -> FallBack](https://github.com/user-attachments/assets/00979cd8-36c7-48c0-806e-6be1a271d5c7)
+
+![Correios -> Configurações de PLP](https://github.com/user-attachments/assets/63606bfd-5b87-49f1-b8b7-b9e4a1eee4c5)
+
+![Correios -> Configurações de PLP dados do Rementente](https://github.com/user-attachments/assets/c4fed868-5bde-455b-b663-2ebdf79a8a2e)
+
+
