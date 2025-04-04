@@ -16,11 +16,11 @@
 
 ## Introdução
 
-O módulo Sigep Web Carrier oferece integração completa com os serviços dos Correios para Magento, permitindo cálculo de fretes, impressão de etiquetas e geração de PLP (Pré-Lista de Postagem). Este guia fornece instruções detalhadas para configurar e otimizar o módulo em sua loja.
+O módulo Correios CWS oferece integração completa com os serviços dos Correios para Magento, permitindo cálculo de fretes, impressão de etiquetas e geração de PLP (Pré-Lista de Postagem). Este guia fornece instruções detalhadas para configurar e otimizar o módulo em sua loja.
 
 ## Estrutura de Navegação
 
-Para acessar todas as configurações do módulo Sigep Web Carrier, siga o caminho:
+Para acessar todas as configurações do módulo Correios CWS, siga o caminho:
 
 1. Faça login no painel administrativo do Magento
 2. Navegue para **Lojas** > **Configuração**
