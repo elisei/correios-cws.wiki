@@ -94,7 +94,7 @@ bin/magento cache:flush
 Para verificar se o módulo foi instalado corretamente:
 
 1. Acesse o painel administrativo do Magento
-2. Navegue para **Vendas** > **Correios CWS** > **Gerenciamento de PLP**
+2. Navegue para **Vendas** > **Correios CWS** > **Gerenciamento de PPN (antiga PLP)**
 3. Se você conseguir visualizar a página de gerenciamento, o módulo está instalado corretamente
 
 Alternativamente, você pode verificar via linha de comando:

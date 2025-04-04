@@ -1,6 +1,6 @@
 # Módulo Correios CWS para Magento
 
-Bem-vindo à documentação oficial do módulo Correios CWS para Magento 2.4+. Este módulo oferece integração completa com os serviços dos Correios do Brasil, permitindo cálculo de fretes, impressão de etiquetas e gerenciamento de PLPs diretamente da sua loja Magento.
+Bem-vindo à documentação oficial do módulo Correios CWS para Magento 2.4+. Este módulo oferece integração completa com os serviços dos Correios do Brasil, permitindo cálculo de fretes, impressão de etiquetas e gerenciamento de PPN (antiga PLP) diretamente da sua loja Magento.
 
 ## Índice Geral
 
@@ -16,12 +16,12 @@ Bem-vindo à documentação oficial do módulo Correios CWS para Magento 2.4+. E
    - [Configuração de Métodos](https://github.com/elisei/correios-cws/wiki/02---Configuração#configuração-de-métodos)
    - [Configurações de Serviço](https://github.com/elisei/correios-cws/wiki/02---Configuração#configurações-de-serviço)
    - [Modo Fallback](https://github.com/elisei/correios-cws/wiki/02---Configuração#modo-fallback)
-   - [Configurações de PLP](https://github.com/elisei/correios-cws/wiki/02---Configuração#configurações-de-plp)
+   - [Configurações de PPN (antiga PLP)](https://github.com/elisei/correios-cws/wiki/02---Configuração#configurações-de-plp)
 5. [Gerenciamento de Etiquetas](https://github.com/elisei/correios-cws/wiki/03-‐-Gerenciamento-de-Etiquetas)
-   - [Acessando o Gerenciamento de PLP](https://github.com/elisei/correios-cws/wiki/03-‐-Gerenciamento-de-Etiquetas#acessando-o-gerenciamento-de-plp)
-   - [Criando uma Nova PLP](https://github.com/elisei/correios-cws/wiki/03-‐-Gerenciamento-de-Etiquetas#criando-uma-nova-plp)
-   - [Adicionando Pedidos à PLP](https://github.com/elisei/correios-cws/wiki/03-‐-Gerenciamento-de-Etiquetas#adicionando-pedidos-à-plp)
-   - [Enviando a PLP para os Correios](https://github.com/elisei/correios-cws/wiki/03-‐-Gerenciamento-de-Etiquetas#enviando-a-plp-para-os-correios)
+   - [Acessando o Gerenciamento de PPN (antiga PLP)](https://github.com/elisei/correios-cws/wiki/03-‐-Gerenciamento-de-Etiquetas#acessando-o-gerenciamento-de-plp)
+   - [Criando uma Nova PPN (antiga PLP)](https://github.com/elisei/correios-cws/wiki/03-‐-Gerenciamento-de-Etiquetas#criando-uma-nova-plp)
+   - [Adicionando Pedidos à PPN (antiga PLP)](https://github.com/elisei/correios-cws/wiki/03-‐-Gerenciamento-de-Etiquetas#adicionando-pedidos-à-plp)
+   - [Enviando a PPN (antiga PLP) para os Correios](https://github.com/elisei/correios-cws/wiki/03-‐-Gerenciamento-de-Etiquetas#enviando-a-plp-para-os-correios)
    - [Fluxo de Processamento](https://github.com/elisei/correios-cws/wiki/03-‐-Gerenciamento-de-Etiquetas#fluxo-de-processamento-automatizado)
    - [Impressão de Etiquetas](https://github.com/elisei/correios-cws/wiki/03-‐-Gerenciamento-de-Etiquetas#imprimindo-etiquetas-de-envio)
 6. [Frete Grátis](https://github.com/elisei/correios-cws/wiki/05-‐-Dúvidas-Comuns#como-criar-regras-de-frete-grátis)
@@ -33,7 +33,7 @@ Bem-vindo à documentação oficial do módulo Correios CWS para Magento 2.4+. E
 
 ## Introdução
 
-O módulo Correios CWS para Magento 2 oferece uma solução completa para integração com os serviços dos Correios do Brasil. Desenvolvido pela O2TI, este módulo utiliza a nova API CWS (também conhecida como PPN) dos Correios, permitindo o cálculo preciso de fretes, geração de etiquetas de envio e gestão de PLPs (Pré-Lista de Postagem).
+O módulo Correios CWS para Magento 2 oferece uma solução completa para integração com os serviços dos Correios do Brasil. Desenvolvido pela O2TI, este módulo utiliza a nova API CWS (também conhecida como PPN) dos Correios, permitindo o cálculo preciso de fretes, geração de etiquetas de envio e gestão de PPN (antiga PLP atual Pré-Postagem Nacional).
 
 ## Requisitos do Sistema
 
@@ -56,13 +56,13 @@ Permite a integração completa com a API dos Correios para cálculo de fretes e
 - **Serviços Adicionais**: Suporte para Aviso de Recebimento (AR), Mão Própria e Valor Declarado
 - **Modo Fallback**: Tabela de contingência para quando a API dos Correios estiver indisponível
 
-### Gerenciamento de PLP
+### Gerenciamento de PPN (antiga PLP)
 
-Permite a criação e gestão de PLPs (Pré-Lista de Postagem) diretamente do painel administrativo do Magento:
+Permite a criação e gestão de PPN (antiga PLP atual Pré-Postagem Nacional) diretamente do painel administrativo do Magento:
 
-- **Criação de PLPs**: Interface intuitiva para criação e gerenciamento de PLPs
-- **Gestão de Pedidos**: Adicione múltiplos pedidos a uma única PLP
-- **Integração com Correios**: Envio automático da PLP para os servidores dos Correios
+- **Criação de PPN (antiga PLP)**: Interface intuitiva para criação e gerenciamento de PPN (antiga PLP)
+- **Gestão de Pedidos**: Adicione múltiplos pedidos a uma única PPN (antiga PLP)
+- **Integração com Correios**: Envio automático da PPN (antiga PLP) para os servidores dos Correios
 - **Rastreamento Automático**: Associação automática de códigos de rastreamento aos pedidos
 - **Documentação**: Geração de relatórios e documentos necessários para postagem
 

@@ -8,7 +8,7 @@
 5. [Configuração de Métodos¹](#configuração-de-métodos)
 6. [Configurações de Serviço¹](#configurações-de-serviço)
 7. [Modo Fallback¹](#modo-fallback)
-8. [Configurações de PLP¹](#configurações-de-plp)
+8. [Configurações de PPN (antiga PLP)¹](#configurações-de-plp)
 9. [Troubleshooting](#troubleshooting)
 10. [Referência de Campos](#referência-de-campos)
 
@@ -16,7 +16,7 @@
 
 ## Introdução
 
-O módulo Correios CWS oferece integração completa com os serviços dos Correios para Magento, permitindo cálculo de fretes, impressão de etiquetas e geração de PLP (Pré-Lista de Postagem). Este guia fornece instruções detalhadas para configurar e otimizar o módulo em sua loja.
+O módulo Correios CWS oferece integração completa com os serviços dos Correios para Magento, permitindo cálculo de fretes, impressão de etiquetas e geração de PPN (antiga PLP) (Pré-Postagem Nacional). Este guia fornece instruções detalhadas para configurar e otimizar o módulo em sua loja.
 
 ## Estrutura de Navegação
 
@@ -34,7 +34,7 @@ Você encontrará a configuração do módulo organizada nas seguintes seções:
 - **Configuração de Métodos**
 - **Configurações de Serviço**
 - **Modo Fallback**
-- **Configurações de PLP**
+- **Configurações de PPN (antiga PLP)**
 
 ![Localização da Configuração do Módulo](https://github.com/user-attachments/assets/757f653a-8121-45ec-a035-0ebca7cc58a2)
 *Figura 1: Acesso à seção Lojas > Configuração*
@@ -183,9 +183,9 @@ O modo de contingência é utilizado quando a API dos Correios está indisponív
 ![Configuração de Fallback](https://github.com/user-attachments/assets/00979cd8-36c7-48c0-806e-6be1a271d5c7)
 *Figura 12: Configuração do modo de contingência*
 
-## Configurações de PLP
+## Configurações de PPN (antiga PLP)
 
-Configure a geração e impressão de etiquetas e PLPs:
+Configure a geração e impressão de etiquetas e PPN (antiga PLP:
 
 1. **Tipo de Etiqueta**:
    - Selecione o tipo de etiqueta desejado (normal, carta registrada, etc.)
@@ -206,10 +206,10 @@ Configure a geração e impressão de etiquetas e PLPs:
    - **CPF/CNPJ**: Documento do remetente (deve ser o mesmo do contrato)
    - **Endereço Completo**: Logradouro, número, complemento, bairro, cidade, CEP, país e estado
 
-> **ATENÇÃO**: Os dados do remetente são obrigatórios para a geração de etiquetas e PLPs.
+> **ATENÇÃO**: Os dados do remetente são obrigatórios para a geração de etiquetas e PPN (antiga PLP.
 
-![Configurações de PLP](https://github.com/user-attachments/assets/63606bfd-5b87-49f1-b8b7-b9e4a1eee4c5)
-*Figura 13: Configurações gerais de PLP*
+![Configurações de PPN (antiga PLP)](https://github.com/user-attachments/assets/63606bfd-5b87-49f1-b8b7-b9e4a1eee4c5)
+*Figura 13: Configurações gerais de PPN (antiga PLP)*
 
 ![Dados do Remetente](https://github.com/user-attachments/assets/c4fed868-5bde-455b-b663-2ebdf79a8a2e)
 *Figura 14: Configuração dos dados do remetente*
@@ -262,10 +262,10 @@ A tabela abaixo apresenta todos os campos de configuração do módulo com suas 
 | **Configurações de Serviço** | Prazo Adicional | Texto | validate-number validate-zero-or-greater | Não | Em dias |
 | **Modo Fallback** | Ativar Modo Fallback | Sim/Não | - | Não | Contingência quando API indisponível |
 | **Modo Fallback** | Peso Padrão para Cálculo | Texto | - | Não | Usado no modo de contingência |
-| **Configurações de PLP** | Tipo de Etiqueta | Seleção | - | Não | Normal, carta, etc. |
-| **Configurações de PLP** | Formato da Etiqueta | Seleção | - | Não | PDF, PNG, etc. |
-| **Configurações de PLP** | Layout de Impressão | Seleção | - | Não | Quantidade por página |
-| **Configurações de PLP** | Status Permitidos | Múltipla Seleção | - | Não | Status para gerar etiquetas |
+| **Configurações de PPN (antiga PLP)** | Tipo de Etiqueta | Seleção | - | Não | Normal, carta, etc. |
+| **Configurações de PPN (antiga PLP)** | Formato da Etiqueta | Seleção | - | Não | PDF, PNG, etc. |
+| **Configurações de PPN (antiga PLP)** | Layout de Impressão | Seleção | - | Não | Quantidade por página |
+| **Configurações de PPN (antiga PLP)** | Status Permitidos | Múltipla Seleção | - | Não | Status para gerar etiquetas |
 | **Dados do Remetente** | Nome | Texto | required-entry | Sim | Nome completo |
 | **Dados do Remetente** | Celular | Texto | required-entry validate-number minimum-length-11 maximum-length-11 | Sim | Somente números com DDD |
 | **Dados do Remetente** | Email | Texto | required-entry | Sim | Email válido |

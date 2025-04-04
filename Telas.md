@@ -22,28 +22,28 @@
 
 ![[Correios -> FallBack](https://github.com/user-attachments/assets/00979cd8-36c7-48c0-806e-6be1a271d5c7)
 
-![Correios -> Configurações de PLP](https://github.com/user-attachments/assets/63606bfd-5b87-49f1-b8b7-b9e4a1eee4c5)
+![Correios -> Configurações de PPN (antiga PLP)](https://github.com/user-attachments/assets/63606bfd-5b87-49f1-b8b7-b9e4a1eee4c5)
 
-![Correios -> Configurações de PLP dados do Rementente](https://github.com/user-attachments/assets/c4fed868-5bde-455b-b663-2ebdf79a8a2e)
+![Correios -> Configurações de PPN (antiga PLP) dados do Rementente](https://github.com/user-attachments/assets/c4fed868-5bde-455b-b663-2ebdf79a8a2e)
 
 ## Gerenciando Etiquetas
 
-![Vendas -> Correios CWS -> Gerenciamento de PLP](https://github.com/user-attachments/assets/d3e674ba-aa8e-4c32-bb0e-8b572af5ef7e)
+![Vendas -> Correios CWS -> Gerenciamento de PPN (antiga PLP)](https://github.com/user-attachments/assets/d3e674ba-aa8e-4c32-bb0e-8b572af5ef7e)
 
-![Vendas -> Correios CWS -> Gerenciamento de PLP -> Dashboard](https://github.com/user-attachments/assets/1f89e16d-b4d7-4dd5-be19-7ca47319da3b)
+![Vendas -> Correios CWS -> Gerenciamento de PPN (antiga PLP) -> Dashboard](https://github.com/user-attachments/assets/1f89e16d-b4d7-4dd5-be19-7ca47319da3b)
 
-![Vendas -> Correios CWS -> Gerenciamento de PLP -> Dashboard](https://github.com/user-attachments/assets/1f89e16d-b4d7-4dd5-be19-7ca47319da3b)
+![Vendas -> Correios CWS -> Gerenciamento de PPN (antiga PLP) -> Dashboard](https://github.com/user-attachments/assets/1f89e16d-b4d7-4dd5-be19-7ca47319da3b)
 
-![Gerenciamento de PLP -> Nova PLP criada](https://github.com/user-attachments/assets/b18c698f-5276-49cc-ac56-7aef874ec67d)
+![Gerenciamento de PPN (antiga PLP) -> Nova PPN (antiga PLP) criada](https://github.com/user-attachments/assets/b18c698f-5276-49cc-ac56-7aef874ec67d)
 
-![Gerenciamento de PLP -> Seleção de Pedidos](https://github.com/user-attachments/assets/d04b4d3a-70d8-4666-a095-416554c2a75e)
+![Gerenciamento de PPN (antiga PLP) -> Seleção de Pedidos](https://github.com/user-attachments/assets/d04b4d3a-70d8-4666-a095-416554c2a75e)
 (aqui colocar nota para explicar que apenas pedidos que estejam no status que selecionou será exibido)
 
-![Gerenciamento de PLP -> Seleção de Pedidos -> Adicionar Pedidos Selecionados](https://github.com/user-attachments/assets/6e0e50d0-b477-4f3c-9b4d-3dac4fb60aa7)
+![Gerenciamento de PPN (antiga PLP) -> Seleção de Pedidos -> Adicionar Pedidos Selecionados](https://github.com/user-attachments/assets/6e0e50d0-b477-4f3c-9b4d-3dac4fb60aa7)
 
-![Gerenciamento de PLP -> Exemplo com um Pedido já associado](https://github.com/user-attachments/assets/52641837-2dee-40c2-98bd-465f84daa7eb)
+![Gerenciamento de PPN (antiga PLP) -> Exemplo com um Pedido já associado](https://github.com/user-attachments/assets/52641837-2dee-40c2-98bd-465f84daa7eb)
 
-![Gerenciamento de PLP -> Enviar Para Serviço Web dos Correios](https://github.com/user-attachments/assets/fd7ad179-198b-432f-890d-cb5a8a7a92f6)
+![Gerenciamento de PPN (antiga PLP) -> Enviar Para Serviço Web dos Correios](https://github.com/user-attachments/assets/fd7ad179-198b-432f-890d-cb5a8a7a92f6)
 
 ![Coleta de dados](https://github.com/user-attachments/assets/923bd76d-15be-4696-8e7c-151429fdcb89)
 
@@ -55,7 +55,7 @@
 
 ![image](https://github.com/user-attachments/assets/297101cf-2127-4bcd-ba01-164de29f3d81)
 
-![Ações da PLP](https://github.com/user-attachments/assets/1276d59f-1f53-4ef2-bfc2-f07e5c3ea3e5)
+![Ações da PPN (antiga PLP)](https://github.com/user-attachments/assets/1276d59f-1f53-4ef2-bfc2-f07e5c3ea3e5)
 
 ![imprimir etiquetas de envio](https://github.com/user-attachments/assets/44eef4ae-d37c-42a5-996d-b7d81bc9dc60)
 

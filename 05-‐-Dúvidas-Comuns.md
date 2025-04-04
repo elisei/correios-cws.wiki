@@ -141,7 +141,7 @@ bin/magento cache:flush
 Para verificar se o módulo foi instalado corretamente:
 
 1. Acesse o painel administrativo do Magento
-2. Navegue para **Vendas** > **Correios CWS** > **Gerenciamento de PLP**
+2. Navegue para **Vendas** > **Correios CWS** > **Gerenciamento de PPN (antiga PLP)**
 3. Se você conseguir visualizar a página de gerenciamento, o módulo está instalado corretamente
 
 Alternativamente, você pode verificar via linha de comando:
@@ -150,15 +150,15 @@ Alternativamente, você pode verificar via linha de comando:
 bin/magento module:status O2TI_SigepWebCarrier
 ```
 
-## Quanto tempo leva para as etiquetas serem geradas após enviar a PLP?
+## Quanto tempo leva para as etiquetas serem geradas após enviar a PPN (antiga PLP)?
 
 O tempo pode variar dependendo da quantidade de pedidos e da resposta dos servidores dos Correios. Geralmente, em condições normais, o processo completo leva de 5 a 15 minutos.
 
 ## O que fazer se uma etiqueta não for gerada mesmo após várias horas?
 
-Verifique os logs de erro do módulo, remova o pedido da PLP atual e tente adicionar a uma nova PLP.
+Verifique os logs de erro do módulo, remova o pedido da PPN (antiga PLP) atual e tente adicionar a uma nova PPN (antiga PLP).
 
-## É possível adicionar pedidos com diferentes métodos de envio (SEDEX, PAC) na mesma PLP?
+## É possível adicionar pedidos com diferentes métodos de envio (SEDEX, PAC) na mesma PPN (antiga PLP)?
 
 Sim, é possível.
 
@@ -199,9 +199,9 @@ O modo de contingência (Fallback) é utilizado quando a API dos Correios está 
 
 Na seção "Configuração de Métodos", clique no botão "Atualizar Serviços" para buscar e atualizar os serviços disponíveis pela API dos Correios. Recomendamos executar esta ação periodicamente para manter os serviços atualizados.
 
-## O pedido não está aparecendo na lista para adicionar à PLP. O que pode ser?
+## O pedido não está aparecendo na lista para adicionar à PPN (antiga PLP). O que pode ser?
 
-Apenas pedidos que estejam nos status configurados em "Status Permitidos para Criar Etiquetas" (na seção Configurações de PLP) serão exibidos nesta lista. Se um pedido não aparece, verifique se ele está em um dos status permitidos.
+Apenas pedidos que estejam nos status configurados em "Status Permitidos para Criar Etiquetas" na seção Configurações de PPN (antiga PLP) serão exibidos nesta lista. Se um pedido não aparece, verifique se ele está em um dos status permitidos.
 
 ## Como posso imprimir várias etiquetas de uma só vez?
 
@@ -213,7 +213,7 @@ Você pode imprimir etiquetas em lote através de:
 
 ## É necessário realizar alguma ação adicional após marcar "Enviar Para Serviço Web dos Correios" como "Sim"?
 
-Não, o sistema processará o envio automaticamente através do cron. Não é necessário realizar nenhuma ação adicional. O tempo de processamento pode variar dependendo da configuração do seu cron e do número de pedidos na PLP.
+Não, o sistema processará o envio automaticamente através do cron. Não é necessário realizar nenhuma ação adicional. O tempo de processamento pode variar dependendo da configuração do seu cron e do número de pedidos na PPN (antiga PLP).
 
 ## Qual a diferença entre "Valor Declarado", "Mão Própria" e "Aviso de Recebimento"?
 
