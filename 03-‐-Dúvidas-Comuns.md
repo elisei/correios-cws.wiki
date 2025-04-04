@@ -1,3 +1,6 @@
+## Qual a API usada
+O módulo, embora tenha referências do SigepWeb já não faz mais uso dessa API e sim a PPN ou CWS, uma nova API disponível pelos Corrreios.
+
 ## Compatibilidade
 Por hora apenas Magento ou Adobe Commerce maior ou igual 2.4.
 
