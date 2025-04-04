@@ -44,46 +44,19 @@
 ![Gerenciamento de PLP -> Exemplo com um Pedido já associado](https://github.com/user-attachments/assets/52641837-2dee-40c2-98bd-465f84daa7eb)
 
 ![Gerenciamento de PLP -> Enviar Para Serviço Web dos Correios](https://github.com/user-attachments/assets/fd7ad179-198b-432f-890d-cb5a8a7a92f6)
-Esse processo deve ser feito quando terminar de criar sua plp, após definir o "Enviar Para Serviço Web dos Correios" como sim, deve salvar o a PLP e aguarda o cron atuar.
 
-## Acompanhando etapas do cron
-Todos os processos aqui descritos são automatizados, isso é apenas uma explicação do fluxo.
-
-O primeiro processo é coletar os detalhes de envio do pedido
 ![Coleta de dados](https://github.com/user-attachments/assets/923bd76d-15be-4696-8e7c-151429fdcb89)
 
-Após coleta, é feito o envio dos dados aos correios e recebimento de algumas informações
 ![Submit](https://github.com/user-attachments/assets/3191ee8e-ab48-48a1-bf9e-df3e8182e27f)
 
-Após o submit, é feita a requisição para obter o recibo do item
 ![Request Label](https://github.com/user-attachments/assets/21d56756-dbc3-4efe-963b-a1f52782f241)
 
-Obtido o recibo é feito o download da etiqueta
 ![image](https://github.com/user-attachments/assets/4fa534c9-1ab9-4430-93a6-06d06effdb46)
-Colocar nota sobre: atenção como o processo de criação de etiqueta é assincrono, pode ser que no momento que faça a solicitação de download a etiqueta pode ainda não estar pronta. Não se preocupe se isso ocorrer o módulo já trata isso e fará novas tentativas para a obter.
 
-Feito o download, o próximo processo executado pelo cron é criar a entrega na Magento
 ![image](https://github.com/user-attachments/assets/297101cf-2127-4bcd-ba01-164de29f3d81)
 
-### Ações da PLP
-Após o processamento da PLP você poderá executar algumas ações
 ![Ações da PLP](https://github.com/user-attachments/assets/1276d59f-1f53-4ef2-bfc2-f07e5c3ea3e5)
-- Baixar Declaração (é a declaração de conteúdo solicitada pelos correios em caso de ausência de nota fiscal)
-- Baixar Relatório de Totais de Envio (PDF com descriação de quantos pedidos tem para cada um dos métodos)
-- Baixar Relatório de Envio (PDF com relatório de cada pedido, tracking code e nome presentes na PLP)
 
-### Como obter a etiqueta
-Você poderia fazer individualizado entrando na entrega criada ou, indo para a seção vendas -> pedidos (ou ainda vendas -> postagens) selecionar os pedidos e em ações clicar em imprimir etiquetas de envio
 ![imprimir etiquetas de envio](https://github.com/user-attachments/assets/44eef4ae-d37c-42a5-996d-b7d81bc9dc60)
 
-
-### Erros e tratamentos
-Após a coleta os dados são enviados aos correios que analisam e retorna, em caso de erro o campo Mensagem de erro, será populado com a informação.
 ![Submit ao CWS](https://github.com/user-attachments/assets/3eb1a450-d6e7-4539-8209-322e694d9f82)
-
-
-
-Você deve analisar o erro então editar o pedido ou a configuração do módulo então remover esse pedido da PLP clicando no botão "Remover" da última coluna ("Ação") dos pedidos associados.
-
-
-Após tratar o erro você deve abrir uma nova PLP e adicionar o pedido já tratado e então seguir o fluxo normal.
