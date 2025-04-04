@@ -38,3 +38,43 @@
 
 ![Gerenciamento de PLP -> Seleção de Pedidos](https://github.com/user-attachments/assets/d04b4d3a-70d8-4666-a095-416554c2a75e)
 (aqui colocar nota para explicar que apenas pedidos que estejam no status que selecionou será exibido)
+
+![Gerenciamento de PLP -> Seleção de Pedidos -> Adicionar Pedidos Selecionados](https://github.com/user-attachments/assets/6e0e50d0-b477-4f3c-9b4d-3dac4fb60aa7)
+
+![Gerenciamento de PLP -> Exemplo com um Pedido já associado](https://github.com/user-attachments/assets/52641837-2dee-40c2-98bd-465f84daa7eb)
+
+![Gerenciamento de PLP -> Enviar Para Serviço Web dos Correios](https://github.com/user-attachments/assets/fd7ad179-198b-432f-890d-cb5a8a7a92f6)
+Esse processo deve ser feito quando terminar de criar sua plp, após definir o "Enviar Para Serviço Web dos Correios" como sim, deve salvar o a PLP e aguarda o cron atuar.
+
+## Acompanhando etapas do cron
+Todos os processos aqui descritos são automatizados, isso é apenas uma explicação do fluxo.
+
+O primeiro processo é coletar os detalhes de envio do pedido
+![Coleta de dados](https://github.com/user-attachments/assets/923bd76d-15be-4696-8e7c-151429fdcb89)
+
+Após coleta, é feito o envio dos dados aos correios e recebimento de algumas informações
+![Submit](https://github.com/user-attachments/assets/3191ee8e-ab48-48a1-bf9e-df3e8182e27f)
+
+Após o submit, é feita a requisição para obter o recibo do item
+![Request Label](https://github.com/user-attachments/assets/21d56756-dbc3-4efe-963b-a1f52782f241)
+
+Obtido o recibo é feito o download da etiqueta
+![image](https://github.com/user-attachments/assets/4fa534c9-1ab9-4430-93a6-06d06effdb46)
+Colocar nota sobre: atenção como o processo de criação de etiqueta é assincrono, pode ser que no momento que faça a solicitação de download a etiqueta pode ainda não estar pronta. Não se preocupe se isso ocorrer o módulo já trata isso e fará novas tentativas para a obter.
+
+Feito o download, o próximo processo executado pelo cron é criar a entrega na Magento
+![image](https://github.com/user-attachments/assets/297101cf-2127-4bcd-ba01-164de29f3d81)
+
+### Ações da PLP
+
+
+### Erros e tratamentos
+Após a coleta os dados são enviados aos correios que analisam e retorna, em caso de erro o campo Mensagem de erro, será populado com a informação.
+![Submit ao CWS](https://github.com/user-attachments/assets/3eb1a450-d6e7-4539-8209-322e694d9f82)
+
+
+
+Você deve analisar o erro então editar o pedido ou a configuração do módulo então remover esse pedido da PLP clicando no botão "Remover" da última coluna ("Ação") dos pedidos associados.
+
+
+Após tratar o erro você deve abrir uma nova PLP e adicionar o pedido já tratado e então seguir o fluxo normal.
