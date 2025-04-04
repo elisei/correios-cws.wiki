@@ -1,4 +1,4 @@
-# Guia de Gerenciamento de Etiquetas - Módulo Sigep Web Carrier
+# Guia de Gerenciamento de Etiquetas
 
 ## Índice
 1. [Introdução](#introdução)
@@ -14,7 +14,7 @@
 
 ## Introdução
 
-O módulo Sigep Web Carrier para Magento permite a geração de etiquetas de envio e gerenciamento de PLPs (Pré-Lista de Postagem) diretamente da sua loja, integrando-se com os serviços dos Correios. Este guia detalha o processo completo de criação, gerenciamento e impressão de etiquetas.
+O módulo Correios CWS para Magento permite a geração de etiquetas de envio e gerenciamento de PLPs (Pré-Lista de Postagem) diretamente da sua loja, integrando-se com os serviços dos Correios. Este guia detalha o processo completo de criação, gerenciamento e impressão de etiquetas.
 
 ## Acessando o Gerenciamento de PLP
 
@@ -24,11 +24,13 @@ Para gerenciar suas PLPs e etiquetas, siga o caminho:
 2. Navegue para **Vendas** > **Correios CWS** > **Gerenciamento de PLP**
 
 ![Acesso ao Gerenciamento de PLP](https://github.com/user-attachments/assets/d3e674ba-aa8e-4c32-bb0e-8b572af5ef7e)
+
 *Figura 1: Acesso ao menu de Gerenciamento de PLP*
 
 Você será direcionado ao dashboard de gerenciamento, onde poderá visualizar todas as PLPs existentes e criar novas.
 
 ![Dashboard do Gerenciamento de PLP](https://github.com/user-attachments/assets/1f89e16d-b4d7-4dd5-be19-7ca47319da3b)
+
 *Figura 2: Dashboard do Gerenciamento de PLP*
 
 ## Criando uma Nova PLP
@@ -42,6 +44,7 @@ Para criar uma nova PLP, siga estes passos:
    - Observações (opcional)
 
 ![Nova PLP Criada](https://github.com/user-attachments/assets/b18c698f-5276-49cc-ac56-7aef874ec67d)
+
 *Figura 3: Formulário de nova PLP*
 
 3. Clique em **Salvar** para criar a PLP
@@ -55,6 +58,7 @@ Após criar uma PLP, você precisa adicionar os pedidos que serão incluídos ne
 1. Na tela de edição da PLP, clique em **Selecionar Pedidos**
 
 ![Seleção de Pedidos](https://github.com/user-attachments/assets/d04b4d3a-70d8-4666-a095-416554c2a75e)
+
 *Figura 4: Tela de seleção de pedidos*
 
 > **IMPORTANTE**: Apenas pedidos que estejam nos status configurados em "Status Permitidos para Criar Etiquetas" (na seção Configurações de PLP) serão exibidos nesta lista. Se um pedido não aparece, verifique se ele está em um dos status permitidos.
@@ -69,6 +73,7 @@ Após criar uma PLP, você precisa adicionar os pedidos que serão incluídos ne
 4. Os pedidos selecionados serão adicionados à lista da PLP
 
 ![Pedido Associado](https://github.com/user-attachments/assets/52641837-2dee-40c2-98bd-465f84daa7eb)
+
 *Figura 6: PLP com um pedido já associado*
 
 ## Enviando a PLP para os Correios
@@ -78,6 +83,7 @@ Quando terminar de adicionar todos os pedidos à PLP, você deve enviá-la para 
 1. Na seção superior da tela de edição da PLP, selecione **Sim** na opção **Enviar Para Serviço Web dos Correios**
 
 ![Enviar Para Serviço Web](https://github.com/user-attachments/assets/fd7ad179-198b-432f-890d-cb5a8a7a92f6)
+
 *Figura 7: Opção para enviar a PLP ao serviço web dos Correios*
 
 2. Clique em **Salvar** para confirmar o envio
@@ -95,6 +101,7 @@ O módulo executa automaticamente uma série de processos para completar a gera�
 O sistema coleta todos os dados necessários do pedido, incluindo informações do destinatário, endereço de entrega, dimensões e peso do pacote.
 
 ![Coleta de Dados](https://github.com/user-attachments/assets/923bd76d-15be-4696-8e7c-151429fdcb89)
+
 *Figura 8: Processo de coleta de dados do pedido*
 
 ### 2. Envio dos Dados aos Correios
@@ -102,6 +109,7 @@ O sistema coleta todos os dados necessários do pedido, incluindo informações 
 Os dados coletados são enviados ao webservice dos Correios para validação e processamento inicial.
 
 ![Submit dos Dados](https://github.com/user-attachments/assets/3191ee8e-ab48-48a1-bf9e-df3e8182e27f)
+
 *Figura 9: Envio dos dados ao serviço dos Correios*
 
 ### 3. Requisição do Recibo do Item
@@ -109,6 +117,7 @@ Os dados coletados são enviados ao webservice dos Correios para validação e p
 Após o processamento inicial, o sistema solicita o recibo do item aos Correios.
 
 ![Request Label](https://github.com/user-attachments/assets/21d56756-dbc3-4efe-963b-a1f52782f241)
+
 *Figura 10: Requisição do recibo do item*
 
 ### 4. Download da Etiqueta
@@ -116,6 +125,7 @@ Após o processamento inicial, o sistema solicita o recibo do item aos Correios.
 Com o recibo disponível, o sistema faz o download da etiqueta de envio.
 
 ![Download da Etiqueta](https://github.com/user-attachments/assets/4fa534c9-1ab9-4430-93a6-06d06effdb46)
+
 *Figura 11: Processo de download da etiqueta*
 
 > **NOTA**: Como o processo de criação de etiqueta é assíncrono, pode ser que no momento da solicitação de download, a etiqueta ainda não esteja pronta. Não se preocupe, o módulo tratará isso automaticamente e fará novas tentativas para obtê-la.
@@ -125,6 +135,7 @@ Com o recibo disponível, o sistema faz o download da etiqueta de envio.
 Finalmente, o sistema cria automaticamente a entrega (shipment) no Magento, associando o código de rastreamento recebido dos Correios.
 
 ![Criação da Entrega](https://github.com/user-attachments/assets/297101cf-2127-4bcd-ba01-164de29f3d81)
+
 *Figura 12: Criação da entrega no Magento*
 
 ## Ações Disponíveis na PLP
@@ -132,6 +143,7 @@ Finalmente, o sistema cria automaticamente a entrega (shipment) no Magento, asso
 Após o processamento completo da PLP, você pode executar diversas ações a partir do dashboard de gerenciamento:
 
 ![Ações da PLP](https://github.com/user-attachments/assets/1276d59f-1f53-4ef2-bfc2-f07e5c3ea3e5)
+
 *Figura 13: Ações disponíveis para uma PLP processada*
 
 ### Documentos Disponíveis
@@ -161,6 +173,7 @@ Existem duas formas de obter e imprimir as etiquetas de envio:
 4. Clique em "Enviar" para gerar as etiquetas
 
 ![Imprimir Etiquetas de Envio](https://github.com/user-attachments/assets/44eef4ae-d37c-42a5-996d-b7d81bc9dc60)
+
 *Figura 14: Opção para imprimir etiquetas de envio em lote*
 
 > **DICA**: A impressão em lote é ideal quando você precisa preparar várias encomendas de uma só vez, economizando tempo no processo de expedição.
