@@ -1,4 +1,4 @@
-# Guia de Configuração do Módulo Sigep Web Carrier para Correios
+# Guia de Configuração do Módulo
 
 ## Índice
 1. [Introdução](#introdução)
