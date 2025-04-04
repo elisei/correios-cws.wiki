@@ -26,4 +26,15 @@
 
 ![Correios -> Configurações de PLP dados do Rementente](https://github.com/user-attachments/assets/c4fed868-5bde-455b-b663-2ebdf79a8a2e)
 
+## Gerenciando Etiquetas
 
+![Vendas -> Correios CWS -> Gerenciamento de PLP](https://github.com/user-attachments/assets/d3e674ba-aa8e-4c32-bb0e-8b572af5ef7e)
+
+![Vendas -> Correios CWS -> Gerenciamento de PLP -> Dashboard](https://github.com/user-attachments/assets/1f89e16d-b4d7-4dd5-be19-7ca47319da3b)
+
+![Vendas -> Correios CWS -> Gerenciamento de PLP -> Dashboard](https://github.com/user-attachments/assets/1f89e16d-b4d7-4dd5-be19-7ca47319da3b)
+
+![Gerenciamento de PLP -> Nova PLP criada](https://github.com/user-attachments/assets/b18c698f-5276-49cc-ac56-7aef874ec67d)
+
+![Gerenciamento de PLP -> Seleção de Pedidos](https://github.com/user-attachments/assets/d04b4d3a-70d8-4666-a095-416554c2a75e)
+(aqui colocar nota para explicar que apenas pedidos que estejam no status que selecionou será exibido)
