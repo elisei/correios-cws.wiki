@@ -212,7 +212,7 @@ R: O tempo pode variar dependendo da quantidade de pedidos e da resposta dos ser
 R: Verifique os logs de erro do módulo, remova o pedido da PLP atual e tente adicionar a uma nova PLP.
 
 **P: É possível adicionar pedidos com diferentes métodos de envio (SEDEX, PAC) na mesma PLP?**  
-R: Sim, é possível, mas para melhor organização recomendamos criar PLPs separadas por tipo de serviço.
+R: Sim, é possível.
 
 **P: O que acontece se eu não imprimir a etiqueta no mesmo dia da geração?**  
 R: As etiquetas geradas ficam armazenadas no sistema e podem ser impressas posteriormente, mas é recomendável que a postagem seja feita dentro do prazo acordado com os Correios para evitar inconsistências de data.
