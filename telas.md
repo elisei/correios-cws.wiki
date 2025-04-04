@@ -66,6 +66,15 @@ Feito o download, o próximo processo executado pelo cron é criar a entrega na 
 ![image](https://github.com/user-attachments/assets/297101cf-2127-4bcd-ba01-164de29f3d81)
 
 ### Ações da PLP
+Após o processamento da PLP você poderá executar algumas ações
+![Ações da PLP](https://github.com/user-attachments/assets/1276d59f-1f53-4ef2-bfc2-f07e5c3ea3e5)
+- Baixar Declaração (é a declaração de conteúdo solicitada pelos correios em caso de ausência de nota fiscal)
+- Baixar Relatório de Totais de Envio (PDF com descriação de quantos pedidos tem para cada um dos métodos)
+- Baixar Relatório de Envio (PDF com relatório de cada pedido, tracking code e nome presentes na PLP)
+
+### Como obter a etiqueta
+Você poderia fazer individualizado entrando na entrega criada ou, indo para a seção vendas -> pedidos (ou ainda vendas -> postagens) selecionar os pedidos e em ações clicar em imprimir etiquetas de envio
+![imprimir etiquetas de envio](https://github.com/user-attachments/assets/44eef4ae-d37c-42a5-996d-b7d81bc9dc60)
 
 
 ### Erros e tratamentos
