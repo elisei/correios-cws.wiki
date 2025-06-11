@@ -240,3 +240,11 @@ Verifique quais serviços estão disponíveis no seu contrato com os Correios. N
 ## Como resolver o erro "dados do remetente incompletos"?
 
 Complete todos os dados do remetente nas configurações do módulo. Todos os campos marcados como obrigatórios precisam ser preenchidos para a geração correta das etiquetas.
+
+## Como é obtido os atributos de altura, largura e comprimento?
+
+Os dados de altura, largura e comprimento são obtidos da CAIXA que cadastrada, ou seja o objeto que você posta é calculado pela caixa que você irá utilizar. Já o calculo da caixa é baseado no Peso do produto.
+
+## Como personalizar o calculo da caixa usada?
+
+Você pode personalizar a seleção da caixa que será enviado o produto para tanto faça um plugin para as funções findPackageByWeight() de https://github.com/elisei/correios-cws/blob/a959d7efd2a07a23da542991793c5df1f6891777/Model/Carrier.php#L736 https://github.com/elisei/correios-cws/blob/a959d7efd2a07a23da542991793c5df1f6891777/Model/Plp/SigepWebDataFormatter.php#L205
